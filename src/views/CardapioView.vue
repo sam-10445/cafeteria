@@ -1,8 +1,12 @@
 <script setup>
+import { useCarrinhoStore } from '@/stores/carrinhoStore'
+const carrinho = useCarrinhoStore()
+
 import cafe_gelado from '@/images/cafe_gelado.png'
 import bólos_chocolate from '@/images/bólos_chocolate.png'
 import cappuccino from '@/images/cappuccino.png'
 import croissant from '@/images/images.png'
+import cardapio_bolo from '@/images/cardapio/cardapio_bolo.jpg'
 
 import CardPadrao from '@/components/CardPadrao.vue';
 import { ref } from 'vue';
@@ -11,27 +15,27 @@ import { ref } from 'vue';
 const produtos = ref([
     {
         id: 1,
-        name: 'Café Gelado',
-        image: cafe_gelado,
-        price: 'R$ 12,00'
+        name: 'cardapio_bolo',
+        image: cardapio_bolo,
+        price: 12
     },
     {
         id: 2,
         name: 'Cappuccino',
         image: cappuccino,
-        price: 'R$ 10,00'
+        price: 10
     },
     {
         id: 3,
         name: 'Bolo de chocolate',
         image: bólos_chocolate,
-        price: 'R$ 15,00'
+        price: 15
     },
     {
         id: 4,
         name: 'Croissant',
         image: croissant,
-        price: 'R$ 15,00'
+        price: 15
     }
 ])
 </script>
@@ -43,29 +47,41 @@ const produtos = ref([
 
         <h3>Cafés</h3>
         <section>
-            <CardPadrao v-for="item in produtos" :key="item.id"
+            <CardPadrao
+                v-for="item in produtos"
+                :key="item.id"
+                :id="item.id"
                 :imagem="item.image"
                 :titulo="item.name"
                 :preco="item.price"
-                />
+                @adicionar="carrinho.adicionar"
+            />
         </section>
 
         <h3>Chá</h3>
         <section>
-            <CardPadrao v-for="item in produtos" :key="item.id"
+            <CardPadrao
+                v-for="item in produtos"
+                :key="item.id"
+                :id="item.id"
                 :imagem="item.image"
                 :titulo="item.name"
                 :preco="item.price"
-                />
+                @adicionar="carrinho.adicionar"
+            />
         </section>
 
         <h3>Bolos</h3>
         <section>
-            <CardPadrao v-for="item in produtos" :key="item.id"
+            <CardPadrao
+                v-for="item in produtos"
+                :key="item.id"
+                :id="item.id"
                 :imagem="item.image"
                 :titulo="item.name"
                 :preco="item.price"
-                />
+                @adicionar="carrinho.adicionar"
+            />
         </section>
     </main>
     

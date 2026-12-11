@@ -15,35 +15,35 @@ const carrinho = useCarrinhoStore();
 
 const produtos = ref([
     {
-        id: 1,
+        id: 16,
         name: 'Cookies',
         description: 'Biscoitos crocantes por fora e macios por dentro, com deliciosas gotas de chocolate.',
         image: cardapio_biscoito,
         price: 12
     },
     {
-        id: 2,
+        id: 10,
         name: 'Batido de Chocolate com Chantilly',
         description: 'Bebida gelada e cremosa de chocolate, finalizada com uma generosa camada de chantilly.',
         image: cardapio_cafe5,
         price: 15
     },
     {
-        id: 3,
+        id: 2,
         name: 'Bolo de Chocolate Trufado',
         description: 'Bolo de chocolate com recheio cremoso de trufa e sabor intenso de cacau.',
         image: cardapio_bolo2,
         price: 10
     },
     {
-        id: 4,
+        id: 23,
         name: 'Croissant com Cobertura',
         description: 'Croissant amanteigado e crocante, finalizado com uma cobertura doce e saborosa.',
         image: cardapio_croissant3,
         price: 15
     },
     {
-        id: 5,
+        id: 28,
         name: 'Bolinha de Queijo',
         description: 'Salgadinho de massa macia com recheio de queijo derretido e casquinha crocante.',
         image: cardapio_salgado3,

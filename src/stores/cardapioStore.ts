@@ -56,43 +56,43 @@ export const useCardapioStore = defineStore('cardapio', {
         ],
 
         cafes: [
-            { id: 1, name: 'Cappuccino com Chantilly', description: 'Café espresso combinado com leite vaporizado, chocolate e uma camada de chantilly.', image: cardapio_cafe, price: 12 },
-            { id: 2, name: 'Latte Gelado Cremoso', description: 'Café espresso com leite gelado e cremoso, servido com bastante gelo.', image: cardapio_cafe2, price: 10 },
-            { id: 3, name: 'Mocha com Chantilly', description: 'Combinação de café espresso, leite e chocolate, finalizada com chantilly.', image: cardapio_cafe3, price: 15 },
-            { id: 4, name: 'Affogato', description: 'Sobremesa italiana que combina uma bola de sorvete com uma dose de café espresso.', image: cardapio_cafe4, price: 15 },
-            { id: 5, name: 'Batido de Chocolate com Chantilly', description: 'Bebida gelada e cremosa de chocolate, finalizada com uma generosa camada de chantilly.', image: cardapio_cafe5, price: 15 }
+            { id: 6, name: 'Cappuccino com Chantilly', description: 'Café espresso combinado com leite vaporizado, chocolate e uma camada de chantilly.', image: cardapio_cafe, price: 12 },
+            { id: 7, name: 'Latte Gelado Cremoso', description: 'Café espresso com leite gelado e cremoso, servido com bastante gelo.', image: cardapio_cafe2, price: 10 },
+            { id: 8, name: 'Mocha com Chantilly', description: 'Combinação de café espresso, leite e chocolate, finalizada com chantilly.', image: cardapio_cafe3, price: 15 },
+            { id: 9, name: 'Affogato', description: 'Sobremesa italiana que combina uma bola de sorvete com uma dose de café espresso.', image: cardapio_cafe4, price: 15 },
+            { id: 10, name: 'Batido de Chocolate com Chantilly', description: 'Bebida gelada e cremosa de chocolate, finalizada com uma generosa camada de chantilly.', image: cardapio_cafe5, price: 15 }
         ],
 
         waffles: [
-            { id: 1, name: 'Waffle de Banana e Chocolate', description: 'Waffle crocante por fora e macio por dentro, acompanhado de banana e chocolate.', image: cardapio_weffle, price: 12 },
-            { id: 2, name: 'Waffle com Sorvete', description: 'Waffle quentinho servido com uma bola de sorvete para uma combinação deliciosa.', image: cardapio_weffle2, price: 10 },
-            { id: 3, name: 'Waffle Sanduíche Recheado', description: 'Waffle preparado em formato de sanduíche, com recheio cremoso entre suas camadas.', image: cardapio_weffle3, price: 15 },
-            { id: 4, name: 'Waffle Recheado', description: 'Waffle dourado com um delicioso recheio que deixa cada pedaço ainda mais especial.', image: cardapio_weffle4, price: 15 },
-            { id: 5, name: 'Waffle com Acompanhamentos', description: 'Waffle servido com acompanhamentos variados para deixar a experiência ainda mais saborosa.', image: cardapio_weffle5, price: 15 }
+            { id: 11, name: 'Waffle de Banana e Chocolate', description: 'Waffle crocante por fora e macio por dentro, acompanhado de banana e chocolate.', image: cardapio_weffle, price: 12 },
+            { id: 12, name: 'Waffle com Sorvete', description: 'Waffle quentinho servido com uma bola de sorvete para uma combinação deliciosa.', image: cardapio_weffle2, price: 10 },
+            { id: 13, name: 'Waffle Sanduíche Recheado', description: 'Waffle preparado em formato de sanduíche, com recheio cremoso entre suas camadas.', image: cardapio_weffle3, price: 15 },
+            { id: 14, name: 'Waffle Recheado', description: 'Waffle dourado com um delicioso recheio que deixa cada pedaço ainda mais especial.', image: cardapio_weffle4, price: 15 },
+            { id: 15, name: 'Waffle com Acompanhamentos', description: 'Waffle servido com acompanhamentos variados para deixar a experiência ainda mais saborosa.', image: cardapio_weffle5, price: 15 }
         ],
 
         biscoitos: [
-            { id: 1, name: 'Cookies', description: 'Biscoitos crocantes por fora e macios por dentro, com deliciosas gotas de chocolate.', image: cardapio_biscoito, price: 12 },
-            { id: 2, name: 'Bolachinha de Goiabada', description: 'Biscoitinhos delicados e amanteigados, com um pedaço de goiabada no centro.', image: cardapio_biscoito2, price: 10 },
-            { id: 3, name: 'Danish Cookies', description: 'Biscoitos amanteigados de origem dinamarquesa, com textura delicada e sabor de manteiga.', image: cardapio_biscoito3, price: 15 },
-            { id: 4, name: 'Biscoitos Natalinos', description: 'Biscoitos especiais com formatos decorativos e sabor delicado, perfeitos para acompanhar um café.', image: cardapio_biscoito4, price: 15 },
-            { id: 5, name: 'Biscoitos de Aveia', description: 'Biscoitos preparados com aveia, com textura levemente crocante e sabor caseiro.', image: cardapio_biscoito5, price: 15 }
+            { id: 16, name: 'Cookies', description: 'Biscoitos crocantes por fora e macios por dentro, com deliciosas gotas de chocolate.', image: cardapio_biscoito, price: 12 },
+            { id: 17, name: 'Bolachinha de Goiabada', description: 'Biscoitinhos delicados e amanteigados, com um pedaço de goiabada no centro.', image: cardapio_biscoito2, price: 10 },
+            { id: 18, name: 'Danish Cookies', description: 'Biscoitos amanteigados de origem dinamarquesa, com textura delicada e sabor de manteiga.', image: cardapio_biscoito3, price: 15 },
+            { id: 19, name: 'Biscoitos Natalinos', description: 'Biscoitos especiais com formatos decorativos e sabor delicado, perfeitos para acompanhar um café.', image: cardapio_biscoito4, price: 15 },
+            { id: 20, name: 'Biscoitos de Aveia', description: 'Biscoitos preparados com aveia, com textura levemente crocante e sabor caseiro.', image: cardapio_biscoito5, price: 15 }
         ],
 
         croissant: [
-            { id: 1, name: 'Croissant Tradicional', description: 'Clássico francês de massa folhada, com camadas leves, crocantes e amanteigadas.', image: cardapio_croissant, price: 12 },
-            { id: 2, name: 'Croissant Recheado', description: 'Croissant de massa folhada e dourada, com um delicioso recheio cremoso.', image: cardapio_croissant2, price: 10 },
-            { id: 3, name: 'Croissant com Cobertura', description: 'Croissant amanteigado e crocante, finalizado com uma cobertura doce e saborosa.', image: cardapio_croissant3, price: 15 },
-            { id: 4, name: 'Croissant com Sorvete', description: 'Croissant quentinho e folhado servido com sorvete, unindo texturas e temperaturas.', image: cardapio_croissant4, price: 15 },
-            { id: 5, name: 'Croissant Recheado com Chocolate', description: 'Massa folhada e amanteigada, recheada com chocolate cremoso.', image: cardapio_croissant5, price: 15 }
+            { id: 21, name: 'Croissant Tradicional', description: 'Clássico francês de massa folhada, com camadas leves, crocantes e amanteigadas.', image: cardapio_croissant, price: 12 },
+            { id: 22, name: 'Croissant Recheado', description: 'Croissant de massa folhada e dourada, com um delicioso recheio cremoso.', image: cardapio_croissant2, price: 10 },
+            { id: 23, name: 'Croissant com Cobertura', description: 'Croissant amanteigado e crocante, finalizado com uma cobertura doce e saborosa.', image: cardapio_croissant3, price: 15 },
+            { id: 24, name: 'Croissant com Sorvete', description: 'Croissant quentinho e folhado servido com sorvete, unindo texturas e temperaturas.', image: cardapio_croissant4, price: 15 },
+            { id: 25, name: 'Croissant Recheado com Chocolate', description: 'Massa folhada e amanteigada, recheada com chocolate cremoso.', image: cardapio_croissant5, price: 15 }
         ],
 
         salgados: [
-            { id: 1, name: 'Pão de Queijo Tradicional', description: 'Clássico pão de queijo brasileiro, com casquinha dourada e interior macio e cheio de queijo.', image: cardapio_salgado, price: 12 },
-            { id: 2, name: 'Empada de Frango', description: 'Massa delicada e amanteigada, recheada com frango temperado e desfiado.', image: cardapio_salgado2, price: 10 },
-            { id: 3, name: 'Bolinha de Queijo', description: 'Salgadinho de massa macia com recheio de queijo derretido e casquinha crocante.', image: cardapio_salgado3, price: 15 },
-            { id: 4, name: 'Coxinha de Frango Cremosa', description: 'Massa macia em formato de coxinha, recheada com frango desfiado e cremoso.', image: cardapio_salgado4, price: 15 },
-            { id: 5, name: 'Biscoito de Polvilho', description: 'Biscoito leve e crocante, feito à base de polvilho, perfeito para acompanhar um café.', image: cardapio_salgado5, price: 15 }
+            { id: 26, name: 'Pão de Queijo Tradicional', description: 'Clássico pão de queijo brasileiro, com casquinha dourada e interior macio e cheio de queijo.', image: cardapio_salgado, price: 12 },
+            { id: 27, name: 'Empada de Frango', description: 'Massa delicada e amanteigada, recheada com frango temperado e desfiado.', image: cardapio_salgado2, price: 10 },
+            { id: 28, name: 'Bolinha de Queijo', description: 'Salgadinho de massa macia com recheio de queijo derretido e casquinha crocante.', image: cardapio_salgado3, price: 15 },
+            { id: 29, name: 'Coxinha de Frango Cremosa', description: 'Massa macia em formato de coxinha, recheada com frango desfiado e cremoso.', image: cardapio_salgado4, price: 15 },
+            { id: 30, name: 'Biscoito de Polvilho', description: 'Biscoito leve e crocante, feito à base de polvilho, perfeito para acompanhar um café.', image: cardapio_salgado5, price: 15 }
         ]
 
     }),

@@ -1,3 +1,8 @@
+<script setup>
+import { useEventosStore } from '@/stores/eventosStore'
+
+const eventos = useEventosStore()
+</script>
 
 <template>
     <main>
@@ -7,36 +12,14 @@
             Confira nossas promoções, aproveite ofertas especiais e descubra as vantagens que preparamos para você!
         </p>
 
-        <section>
+        <section v-for="evento in eventos.eventos" :key="evento.id">
             <div class="titulo">
-                <h3>Festival de Cafés!</h3>
-                <p>Um convite para descobrir novos sabores!</p>
+                <h3>{{ evento.titulo }}</h3>
+                <p>{{ evento.subtitulo }}</p>
             </div>
 
             <div class="descricao">
-                <p>Experimente diferentes tipos de café, preparados especialmente para a ocasião. Uma oportunidade de conhecer novas combinações e aproveitar momentos especiais.</p>
-            </div>
-        </section>
-
-        <section>
-            <div class="titulo">
-                <h3>Happy Hour</h3>
-                <p>Seu fim de tarde merece um café especial!</p>
-            </div>
-
-            <div class="descricao">
-                <p>Aproveite descontos em cafés selecionados e acompanhamentos durante nosso horário especial. Uma pausa perfeita para relaxar e aproveitar.</p>
-            </div>
-        </section>
-
-        <section>
-            <div class="titulo">
-                <h3>Combo Especial</h3>
-                <p>Café e acompanhamento: a combinação perfeita!</p>
-            </div>
-
-            <div class="descricao">
-                <p>Escolha entre nossas opções de cafés e combine com um doce ou salgado por um preço promocional. Disponível por tempo limitado.</p>
+                <p>{{ evento.descricao }}</p>
             </div>
         </section>
     </main>

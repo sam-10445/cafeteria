@@ -37,39 +37,64 @@ import logotipo_invertido from '@/images/logotipo-invertido.png'
 </template>
 
 <style scoped>
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
-footer{
+footer {
     padding: 1.3rem;
+    font-family: 'Montserrat', sans-serif;
+    color: #F6F4E9;
 }
-section{
+section {
     display: grid;
     grid-template-columns: 1fr auto auto;
     column-gap: 10rem;
     align-items: start;
     margin-bottom: 1rem;
 }
-section div:first-child p{
+section div:first-child p {
     text-align: left;
 }
-div{
-    font-size: larger;
+div {
+    font-size: 1rem;
+    font-weight: 400;
     margin: 1rem;
 }
-ul{
-    
+h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #F6F4E9;
+    margin-bottom: 0.8rem;
+}
+ul {
     text-decoration: none;
 }
-li{
+li {
     list-style-type: none;
+    margin: 0.4rem 0;
 }
-a{
+a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 400;
     text-decoration: none;
-    color: #FAF4EB;
+    color: #F6F4E9;
 }
-p{
+a:hover {
+    color: #E9D8C3;
+}
+p {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #F6F4E9;
     text-align: center;
+}
+footer img {
+    width: 6rem;
+    height: auto;
+    display: block;
+    margin: 2rem;
 }
 </style>

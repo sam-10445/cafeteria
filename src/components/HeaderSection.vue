@@ -17,36 +17,48 @@ import logotipo from '@/images/logotipo.png'
 </template>
 
 <style scoped>
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
-header{
+header {
     background-color: #F6F4E9;
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 2rem;
 }
-ul{
-    font-size: large;
+ul {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
     display: flex;
     text-decoration: none;
 }
-li{
+li {
     list-style-type: none;
     margin: 0.5rem 1rem;
     padding: 1rem;
 }
-li:hover{
+li:hover {
     background-color: #F4F4EB;
     border-radius: 2rem;
     padding: 1rem;
 }
-li:hover a{
-    color: #482820;
-}
-a{
+a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
     text-decoration: none;
-    color: #FAF4EB;
+    color: #F6F4E9;
+}
+
+li:hover a {
+    color: #472820;
+}
+header h1 img {
+    width: 6rem;
+    height: auto;
+    display: block;
 }
 </style>

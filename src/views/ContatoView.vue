@@ -46,30 +46,64 @@ import cafe_contato from '@/images/cafe_contato.png'
 </template>
 
 <style scoped>
-
-main{
-    width:min-content;
+main {
+    width: min-content;
     margin: 2rem auto;
 }
-section{
+
+section {
     display: flex;
     justify-content: center;
     margin: 3rem 0;
 }
-#conteudo{
+
+#conteudo {
     font-size: 1.8rem;
-    margin-bottom: 5rem
+    margin-bottom: 5rem;
 }
-img{
+
+#conteudo h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #472820;
+}
+
+#conteudo h2 b {
+    font-weight: 500;
+}
+
+#conteudo p {
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #55504A;
+}
+
+img {
     width: 25rem;
 }
-#local{
+
+#local {
     background-color: #FCF5EA;
     color: #472820;
     font-size: 1.2rem;
     padding: 3rem;
 }
-div{
+
+#local h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #472820;
+}
+
+#local p {
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #55504A;
+}
+
+div {
     margin: 0 2rem;
 }
 </style>

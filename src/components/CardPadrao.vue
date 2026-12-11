@@ -1,6 +1,7 @@
 <script setup>
+import { computed } from 'vue'
 
-defineProps({
+const props = defineProps({
     id: {
         type: Number,
         required: true
@@ -12,6 +13,10 @@ defineProps({
         type: String,
         required: true
     },
+    descricao: {
+        type: String,
+        required: true
+    },
     preco: {
         type: Number,
         required: true
@@ -20,6 +25,12 @@ defineProps({
 
 const emit = defineEmits(['adicionar'])
 
+const precoFormatado = computed(() => {
+    return props.preco.toLocaleString('pt-BR', {
+        style: 'currency',
+        currency: 'BRL'
+    })
+})
 </script>
 
 <template>
@@ -31,12 +42,18 @@ const emit = defineEmits(['adicionar'])
 
             <h3>{{ titulo }}</h3>
 
-            <button
-                @click="emit('adicionar', { id, nome: titulo, imagem, preco })"
-                aria-label="Adicionar ao carrinho"
-            >
-                +
-            </button>
+            <p>{{ descricao }}</p>
+
+            <div class="card-preco">
+                <strong>{{ precoFormatado }}</strong>
+
+                <button
+                    @click="emit('adicionar', { id, nome: titulo, imagem, preco })"
+                    aria-label="Adicionar ao carrinho"
+                >
+                    +
+                </button>
+            </div>
 
         </div>
 
@@ -44,67 +61,82 @@ const emit = defineEmits(['adicionar'])
 </template>
 
 <style scoped>
-div.card {
-    width: 300px;
+
+.card {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    min-height: 440px;
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
     border-radius: 2rem;
     background-color: #ffffff;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    margin: 1rem;
-    padding-bottom: 1rem;
+    margin: 0;
+    overflow: hidden;
 }
 
-div img {
+.card img {
     width: 100%;
-    height: 180px;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    flex-shrink: 0;
 }
 
-div.card div {
-    padding: 12px 16px;
-    color: #333333;
-}
-
-div.card h3 {
-    margin: 4px 4px 4px 0.8rem;
-    font-size: 1.1rem;
-}
-
-div.card p {
-    margin: 8px;
-    font-size: 0.9rem;
-    color: #444444;
-}
-
-button {
-    margin: 0.8rem;
-    padding: 0.7rem 1rem;
-    border: none;
-    border-radius: 1rem;
-    background-color: #472820;
-    color: #F6F4E9;
-    cursor: pointer;
-}
 .card-info {
+    padding: 1.3rem 1.2rem;
+    color: #55504A;
+    font-family: 'Montserrat', sans-serif;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 1.5rem;
+    flex-direction: column;
+    flex: 1;
 }
 
 .card-info h3 {
-    margin: 0;
+    margin: 0 0 0.8rem;
     font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.35;
     color: #472820;
 }
 
-.card-info button {
-    width: 40px;
-    height: 40px;
-    border: 2px solid #000000;
+.card-info p {
+    margin: 0;
+    flex: 1;
+    min-height: 4.5rem;
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #55504A;
+}
+
+.card-preco {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.3rem;
+}
+
+.card-preco strong {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #472820;
+}
+
+.card-preco button {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border: 2px solid #472820;
     border-radius: 50%;
     background-color: transparent;
-    color: #000000;
+    color: #472820;
+    font-family: 'Montserrat', sans-serif;
     font-size: 28px;
-    font-weight: 300;
+    font-weight: 400;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -112,5 +144,44 @@ button {
     padding: 0;
     margin: 0;
     line-height: 1;
+}
+
+.card-preco button:hover {
+    background-color: #472820;
+    color: #F6F4E9;
+    border-color: #472820;
+}
+
+@media (max-width: 500px) {
+    .card {
+        min-height: 360px;
+        border-radius: 1.3rem;
+    }
+
+    .card img {
+        height: 160px;
+    }
+
+    .card-info {
+        padding: 0.9rem;
+    }
+
+    .card-info h3 {
+        font-size: 0.95rem;
+    }
+
+    .card-info p {
+        font-size: 0.8rem;
+    }
+
+    .card-preco strong {
+        font-size: 1rem;
+    }
+
+    .card-preco button {
+        width: 35px;
+        height: 35px;
+        font-size: 24px;
+    }
 }
 </style>

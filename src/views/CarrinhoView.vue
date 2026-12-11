@@ -72,8 +72,18 @@ main {
     font-size: 2rem;
 }
 
+#principal h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #472820;
+}
+
 #principal p {
     width: 50%;
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #55504A;
 }
 
 .produto {
@@ -99,6 +109,20 @@ main {
     gap: 0.5rem;
 }
 
+.informacoes h3,
+.total h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #472820;
+}
+
+.informacoes p,
+#produtos > p {
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: #55504A;
+}
+
 button {
     width: fit-content;
     padding: 0.6rem 1rem;
@@ -106,6 +130,9 @@ button {
     border-radius: 1rem;
     background-color: #472820;
     color: #F6F4E9;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 400;
     cursor: pointer;
 }
 
@@ -113,5 +140,4 @@ button {
     text-align: right;
     margin: 2rem 0;
 }
-
 </style>
